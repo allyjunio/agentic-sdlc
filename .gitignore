@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.db
+*.db-*
+audit_logs/*
+!audit_logs/.gitkeep
+workspace/.git/
